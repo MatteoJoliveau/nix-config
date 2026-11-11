@@ -1,5 +1,17 @@
 { lib, ... }:
 
+let
+  divinityOriginalSin2Ports = [
+    {
+      from = 23243;
+      to = 23252;
+    }
+    {
+      from = 23253;
+      to = 23262;
+    }
+  ];
+in
 with lib;
 {
   networking = {
@@ -12,6 +24,9 @@ with lib;
         4173
         5173
       ];
+
+      allowedTCPPortRanges = divinityOriginalSin2Ports;
+      allowedUDPPortRanges = divinityOriginalSin2Ports;
 
       extraCommands = "
         iptables -I nixos-fw 1 -i br+ -j ACCEPT
