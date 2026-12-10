@@ -18,6 +18,7 @@ with lib;
     networkmanager.enable = mkDefault true;
     useDHCP = mkDefault true;
     enableIPv6 = true;
+    search = [ ];
 
     firewall = {
       allowedTCPPorts = [

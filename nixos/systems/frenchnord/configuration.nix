@@ -40,7 +40,7 @@
     fsType = "ext4";
   };
 
-  services.cloudflare-warp.enable = true;
+  services.cloudflare-warp.enable = false;
 
   # This value determines the NixOS release from which the default
   # settings for stateful data, like file locations and database versions
