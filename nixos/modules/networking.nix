@@ -39,16 +39,18 @@ with lib;
     };
 
     hosts = {
-      "127.0.0.1" = ["host.docker.internal"];
+      "127.0.0.1" = [ "host.docker.internal" ];
     };
   };
 
   # Avahi/mDNS
   services.avahi = {
     enable = true;
-    publish = {
-      enable = true;
-      userServices = true;
+    settings = {
+      publish = {
+        disable-publishing = false;
+        publish-addresses = true;
+      };
     };
   };
 }

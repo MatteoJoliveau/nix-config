@@ -18,9 +18,9 @@ let
     libxi
     alsa-lib
     pulseaudio
-    libz
     krb5.dev
     zenity
+    zlib
     udev
   ];
 in

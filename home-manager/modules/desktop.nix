@@ -19,7 +19,7 @@ mkIf enabled {
     languagetool
     libsecret
     nextcloud-client
-    libreoffice-qt-fresh
+    libreoffice-qt
     obs-studio
     scribus
     slack

@@ -56,7 +56,7 @@ in
         go
         gh
         insomnia
-        jetbrains.datagrip
+        datagrip
         jo
         jq
         k9s

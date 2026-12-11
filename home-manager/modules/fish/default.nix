@@ -43,7 +43,7 @@
       set -gx --path XDG_DATA_DIRS $XDG_DATA_DIRS /usr/share/glib-2.0/schemas /usr/share/ubuntu /usr/share/gnome /usr/local/share /usr/share /var/lib/flatpak/exports/share $HOME/.local/share/flatpak/exports/share
       set -gx RIP_GRAVEYARD /tmp/graveyard-$USER
 
-      eval (direnv hook fish)
+      direnv hook fish | source
       eval (rip completions fish)
       zoxide init fish | source
     '';

@@ -16,9 +16,9 @@ let
     libx11
     libGL
     libxi
-    libz
     krb5.dev
     zenity
+    zlib
     udev
   ];
 in
